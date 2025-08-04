@@ -351,5 +351,42 @@ ul {
 
 .recenzijaTitle {
   margin-top: 50px;
-
 }
+
+/*TODO: should we modularize the css? the below code is used only in contatct.astro for now*/
+
+
+.diagonal-wrapper {
+  background-color: #0f172a; /* darkBlue or use Tailwind var */
+  padding: 2px; /* matches border-2 */
+  display: inline-block;
+  clip-path: polygon(
+    0% 0%, 90% 0%, 100% 10%,
+    100% 100%, 10% 100%, 0% 90%
+  );
+}
+
+
+.diagonal-border {
+  clip-path: polygon(
+    0% 0%,
+    90% 0%,
+    100% 10%,
+    100% 100%,
+    10% 100%,
+    0% 90%
+  );
+}
+
+.diagonal-square {
+  @apply bg-white text-darkBlue;
+  clip-path: polygon(
+    0% 0%,
+    90% 0%,
+    100% 10%,
+    100% 100%,
+    10% 100%,
+    0% 90%
+  );
+}
+
